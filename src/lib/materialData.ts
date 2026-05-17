@@ -1,0 +1,330 @@
+export interface MaterialProduct {
+  id: number;
+  slug: string;
+  name: string;
+  category: string;
+  brand: string;
+  model: string;
+  spec: string;
+  origin: string;
+  priceYudu: string;
+  priceGanzhou: string;
+  priceOnline: string;
+  trend: "up" | "down" | "stable";
+  updateDate: string;
+  params: { key: string; value: string }[];
+  shops: { name: string; address: string; market: string; phone: string }[];
+  tags: string[];
+  isMoistureProof: boolean;
+  isSuitableForOld: boolean;
+  isSuitableForChild: boolean;
+  description: string;
+  relatedCases: number[];
+  reviews: { user: string; rating: number; content: string; date: string }[];
+}
+
+export const materialProducts: MaterialProduct[] = [
+  {
+    id: 1,
+    slug: "dongpeng-yd8001",
+    name: "东鹏瓷砖 YD8001",
+    category: "瓷砖",
+    brand: "东鹏",
+    model: "YD8001",
+    spec: "800×800mm 柔光砖",
+    origin: "广东佛山",
+    priceYudu: "¥88/㎡",
+    priceGanzhou: "¥85/㎡",
+    priceOnline: "¥92/㎡",
+    trend: "up",
+    updateDate: "2026-05-10",
+    params: [
+      { key: "吸水率", value: "≤0.5%" },
+      { key: "防滑等级", value: "R10" },
+      { key: "耐磨度", value: "PEI IV级" },
+      { key: "厚度", value: "10mm" },
+      { key: "执行标准", value: "GB/T 4100-2015" },
+    ],
+    shops: [
+      { name: "东鹏瓷砖于都旗舰店", address: "乐都建材市场A区12栋", market: "乐都建材市场", phone: "0797-6234XXX" },
+      { name: "东鹏瓷砖上欧店", address: "上欧建材城B区3层", market: "上欧建材城", phone: "0797-6235XXX" },
+    ],
+    tags: ["防滑", "低吸水率", "柔光", "于都适用"],
+    isMoistureProof: true,
+    isSuitableForOld: true,
+    isSuitableForChild: true,
+    description: "东鹏瓷砖YD8001为800×800mm规格柔光砖，吸水率≤0.5%，防滑等级R10，特别适合于都回南天环境。表面采用缎光釉工艺，光泽度约15度，不刺眼且易于清洁。",
+    relatedCases: [1, 4, 6],
+    reviews: [
+      { user: "金融中心业主", rating: 5, content: "铺完效果很好，回南天地面也不滑，推荐！", date: "2026-04" },
+      { user: "嘉福尊品业主", rating: 4, content: "价格对比了几家，乐都店给的折扣最大，5.8折拿下。", date: "2026-03" },
+    ],
+  },
+  {
+    id: 2,
+    slug: "libang-kongjiaquan",
+    name: "立邦抗甲醛五合一乳胶漆",
+    category: "涂料",
+    brand: "立邦",
+    model: "抗甲醛五合一",
+    spec: "18L/桶",
+    origin: "上海",
+    priceYudu: "¥358/桶",
+    priceGanzhou: "¥345/桶",
+    priceOnline: "¥380/桶",
+    trend: "stable",
+    updateDate: "2026-05-12",
+    params: [
+      { key: "VOC含量", value: "≤50g/L" },
+      { key: "甲醛净化率", value: "≥85%" },
+      { key: "耐擦洗次数", value: "≥6000次" },
+      { key: "遮盖力", value: "≥0.95" },
+      { key: "环保标准", value: "十环认证/法国A+" },
+    ],
+    shops: [
+      { name: "立邦于都专卖店", address: "上欧建材城C区1层", market: "上欧建材城", phone: "0797-6236XXX" },
+      { name: "立邦乐都店", address: "乐都建材市场D区5栋", market: "乐都建材市场", phone: "0797-6237XXX" },
+    ],
+    tags: ["零VOC", "耐擦洗", "抗甲醛", "于都适用"],
+    isMoistureProof: true,
+    isSuitableForOld: true,
+    isSuitableForChild: true,
+    description: "立邦抗甲醛五合一乳胶漆，通过分解甲醛技术持续净化室内空气，VOC含量≤50g/L，耐擦洗次数≥6000次。特别适合于都新房装修，梅雨季施工后通风1个月即可入住。",
+    relatedCases: [1, 3, 5, 7],
+    reviews: [
+      { user: "时代南郡业主", rating: 5, content: "刷完几乎没有味道，测了甲醛也达标，很满意。", date: "2026-05" },
+      { user: "贡江雅苑业主", rating: 5, content: "杏子灰颜色很好看，师傅说覆盖率很好。", date: "2026-04" },
+    ],
+  },
+  {
+    id: 3,
+    slug: "jiomu-zhineng-matong",
+    name: "九牧智能马桶 S700",
+    category: "卫浴",
+    brand: "九牧",
+    model: "S700",
+    spec: "305/400mm坑距",
+    origin: "福建泉州",
+    priceYudu: "¥2199",
+    priceGanzhou: "¥2099",
+    priceOnline: "¥2399",
+    trend: "down",
+    updateDate: "2026-05-08",
+    params: [
+      { key: "冲水方式", value: "虹吸式" },
+      { key: "加热方式", value: "即热式" },
+      { key: "座圈加热", value: "支持" },
+      { key: "暖风烘干", value: "支持" },
+      { key: "抗菌座圈", value: "SIAA认证" },
+    ],
+    shops: [
+      { name: "九牧卫浴于都店", address: "东部商贸城A区1层", market: "东部商贸城", phone: "0797-6238XXX" },
+      { name: "九牧上欧专卖店", address: "上欧建材城D区2层", market: "上欧建材城", phone: "0797-6239XXX" },
+    ],
+    tags: ["即热", "抗菌", "智能", "性价比"],
+    isMoistureProof: false,
+    isSuitableForOld: true,
+    isSuitableForChild: true,
+    description: "九牧S700智能马桶采用即热式加热，无需储水箱，更卫生节能。座圈通过SIAA抗菌认证，适合有老人和儿童的家庭。于都东部商贸城门店经常有套餐活动，建议关注。",
+    relatedCases: [4, 9],
+    reviews: [
+      { user: "嘉福尊品业主", rating: 5, content: "即热式真的很舒服，冬天再也不怕冰屁股了。", date: "2026-03" },
+      { user: "金融中心业主", rating: 4, content: "安装师傅很专业，就是烘干功能夏天用不上。", date: "2026-04" },
+    ],
+  },
+  {
+    id: 4,
+    slug: "dawangye-fangchao",
+    name: "大王椰防潮板材 ENF级",
+    category: "定制柜",
+    brand: "大王椰",
+    model: "防潮系列",
+    spec: "1220×2440×18mm",
+    origin: "浙江杭州",
+    priceYudu: "¥165/张",
+    priceGanzhou: "¥158/张",
+    priceOnline: "¥172/张",
+    trend: "up",
+    updateDate: "2026-05-14",
+    params: [
+      { key: "环保等级", value: "ENF级" },
+      { key: "吸水膨胀率", value: "≤8%" },
+      { key: "静曲强度", value: "≥15MPa" },
+      { key: "密度", value: "≥680kg/m³" },
+      { key: "表面耐磨", value: "≥350转" },
+    ],
+    shops: [
+      { name: "大王椰于都总代理", address: "乐都建材市场B区8栋", market: "乐都建材市场", phone: "0797-6240XXX" },
+      { name: "大王椰板材上欧店", address: "上欧建材城E区1层", market: "上欧建材城", phone: "0797-6241XXX" },
+    ],
+    tags: ["防潮", "E0级", "ENF级", "于都适用"],
+    isMoistureProof: true,
+    isSuitableForOld: true,
+    isSuitableForChild: true,
+    description: "大王椰防潮板材专为潮湿环境设计，吸水膨胀率≤8%，远低于普通板材的15%-20%。ENF级环保标准，甲醛释放量≤0.025mg/m³。是于都回南天地区定制衣柜、橱柜的首选板材。",
+    relatedCases: [1, 3, 5, 6, 7],
+    reviews: [
+      { user: "贡江雅苑业主", rating: 5, content: "用了两年，回南天柜体完全没有变形，强烈推荐！", date: "2026-04" },
+      { user: "时代南郡业主", rating: 5, content: "ENF级确实没什么味道，安装完就能放衣服。", date: "2026-05" },
+    ],
+  },
+  {
+    id: 5,
+    slug: "daziran-duoceng-diban",
+    name: "大自然多层实木地板",
+    category: "地板",
+    brand: "大自然",
+    model: "橡木本色",
+    spec: "910×127×15mm",
+    origin: "广东佛山",
+    priceYudu: "¥218/㎡",
+    priceGanzhou: "¥208/㎡",
+    priceOnline: "¥235/㎡",
+    trend: "stable",
+    updateDate: "2026-05-11",
+    params: [
+      { key: "基材", value: "桉木多层" },
+      { key: "表面", value: "橡木实木皮" },
+      { key: "环保等级", value: "E0级" },
+      { key: "耐磨等级", value: "AC3" },
+      { key: "含水率", value: "8%-12%" },
+    ],
+    shops: [
+      { name: "大自然地板于都店", address: "乐都建材市场C区3栋", market: "乐都建材市场", phone: "0797-6242XXX" },
+      { name: "大自然上欧旗舰店", address: "上欧建材城F区2层", market: "上欧建材城", phone: "0797-6243XXX" },
+    ],
+    tags: ["多层实木", "E0级", "橡木", "稳定"],
+    isMoistureProof: true,
+    isSuitableForOld: true,
+    isSuitableForChild: true,
+    description: "大自然多层实木地板采用纵横交错的桉木基材，稳定性远优于纯实木地板，适合于都回南天环境。表面为天然橡木皮，纹理自然，脚感舒适。含水率控制在8%-12%，安装后不易起拱变形。",
+    relatedCases: [5, 7, 11],
+    reviews: [
+      { user: "金融中心业主", rating: 4, content: "脚感很好，就是铺完要通风一段时间。", date: "2026-03" },
+      { user: "贡江雅苑业主", rating: 5, content: "回南天一点问题没有，比朋友家的强化地板好多了。", date: "2026-04" },
+    ],
+  },
+  {
+    id: 6,
+    slug: "yuhong-fangshui",
+    name: "东方雨虹JS聚合物防水涂料",
+    category: "涂料",
+    brand: "东方雨虹",
+    model: "JS-101",
+    spec: "20kg/桶",
+    origin: "北京",
+    priceYudu: "¥185/桶",
+    priceGanzhou: "¥178/桶",
+    priceOnline: "¥198/桶",
+    trend: "stable",
+    updateDate: "2026-05-13",
+    params: [
+      { key: "类型", value: "JS聚合物水泥基" },
+      { key: "拉伸强度", value: "≥1.2MPa" },
+      { key: "断裂伸长率", value: "≥200%" },
+      { key: "不透水性", value: "0.3MPa/30min" },
+      { key: "固含量", value: "≥65%" },
+    ],
+    shops: [
+      { name: "东方雨虹于都店", address: "乐都建材市场D区6栋", market: "乐都建材市场", phone: "0797-6244XXX" },
+      { name: "雨虹防水上欧店", address: "上欧建材城G区1层", market: "上欧建材城", phone: "0797-6245XXX" },
+    ],
+    tags: ["柔韧型", "防水", "于都适用", "梅雨季"],
+    isMoistureProof: true,
+    isSuitableForOld: false,
+    isSuitableForChild: false,
+    description: "东方雨虹JS聚合物防水涂料为刚柔并济型防水材料，拉伸强度≥1.2MPa，断裂伸长率≥200%，能覆盖基层细微裂缝。特别适合于都梅雨季卫生间、厨房、阳台防水施工。",
+    relatedCases: [1, 7, 10],
+    reviews: [
+      { user: "陈工长", rating: 5, content: "做防水十几年，雨虹的JS系列质量最稳定，业主反馈也好。", date: "2026-05" },
+      { user: "金融中心业主", rating: 5, content: "闭水试验48小时，楼下完全没渗漏。", date: "2026-04" },
+    ],
+  },
+  {
+    id: 7,
+    slug: "monalisa-yanban",
+    name: "蒙娜丽莎岩板 鱼肚白",
+    category: "瓷砖",
+    brand: "蒙娜丽莎",
+    model: "120-240DBP13601",
+    spec: "1200×2400×9mm",
+    origin: "广东佛山",
+    priceYudu: "¥680/㎡",
+    priceGanzhou: "¥650/㎡",
+    priceOnline: "¥720/㎡",
+    trend: "down",
+    updateDate: "2026-05-09",
+    params: [
+      { key: "吸水率", value: "≤0.05%" },
+      { key: "莫氏硬度", value: "≥6级" },
+      { key: "抗冲击", value: "≥0.8J" },
+      { key: "耐高温", value: "≥200℃" },
+      { key: "防滑等级", value: "R9" },
+    ],
+    shops: [
+      { name: "蒙娜丽莎于都旗舰店", address: "乐都建材市场E区1栋", market: "乐都建材市场", phone: "0797-6246XXX" },
+      { name: "蒙娜丽莎东部店", address: "东部商贸城B区2层", market: "东部商贸城", phone: "0797-6247XXX" },
+    ],
+    tags: ["岩板", "高端", "电视背景墙", "轻奢"],
+    isMoistureProof: true,
+    isSuitableForOld: true,
+    isSuitableForChild: true,
+    description: "蒙娜丽莎岩板鱼肚白系列，1200×2400mm大规格，可一板到顶做电视背景墙。吸水率≤0.05%，耐高温≥200℃，可直接接触食物，做厨房台面也完全没问题。",
+    relatedCases: [4, 9],
+    reviews: [
+      { user: "嘉福尊品业主", rating: 5, content: "电视背景墙效果太惊艳了，朋友来都说像豪宅。", date: "2026-03" },
+      { user: "于都名匠", rating: 5, content: "大板铺贴技术要求高，但成品效果确实比普通瓷砖好很多。", date: "2026-04" },
+    ],
+  },
+  {
+    id: 8,
+    slug: "xidiun-sheji",
+    name: "西顿照明无主灯系列",
+    category: "灯具",
+    brand: "西顿",
+    model: "CET2312",
+    spec: "7W 3500K 无边框",
+    origin: "广东惠州",
+    priceYudu: "¥128/个",
+    priceGanzhou: "¥125/个",
+    priceOnline: "¥138/个",
+    trend: "stable",
+    updateDate: "2026-05-15",
+    params: [
+      { key: "功率", value: "7W" },
+      { key: "色温", value: "3500K" },
+      { key: "显色指数", value: "Ra≥90" },
+      { key: "光束角", value: "24°/36°" },
+      { key: "寿命", value: "≥30000小时" },
+    ],
+    shops: [
+      { name: "西顿照明于都店", address: "上欧建材城H区3层", market: "上欧建材城", phone: "0797-6248XXX" },
+      { name: "西顿乐都专卖店", address: "乐都建材市场F区4栋", market: "乐都建材市场", phone: "0797-6249XXX" },
+    ],
+    tags: ["无主灯", "显色好", "防眩", "现代简约"],
+    isMoistureProof: false,
+    isSuitableForOld: true,
+    isSuitableForChild: true,
+    description: "西顿无主灯系列射灯，显色指数Ra≥90，能真实还原物体颜色。深防眩设计，见光不见灯，适合客厅、卧室无主灯设计。3500K暖白光营造温馨氛围，是于都年轻业主的热门选择。",
+    relatedCases: [1, 4, 6, 12],
+    reviews: [
+      { user: "金融中心业主", rating: 5, content: "灯光效果很好，家里看起来高级很多。", date: "2026-04" },
+      { user: "嘉福尊品业主", rating: 4, content: "显色确实好，但安装时吊顶高度要留够。", date: "2026-03" },
+    ],
+  },
+];
+
+export const materialCategoriesFull = [
+  { name: "瓷砖", slug: "cizhuan", count: 2 },
+  { name: "涂料", slug: "tuliao", count: 2 },
+  { name: "卫浴", slug: "weiyu", count: 1 },
+  { name: "定制柜", slug: "dingzhigui", count: 1 },
+  { name: "地板", slug: "diban", count: 1 },
+  { name: "灯具", slug: "dengju", count: 1 },
+];
+
+export const materialMarkets = [
+  { name: "乐都建材市场", address: "于都县贡江镇", shops: 120, brands: 80, isLocal: true },
+  { name: "上欧建材城", address: "于都县上欧工业园", shops: 95, brands: 65, isLocal: true },
+  { name: "赣州东部综合建材商贸城", address: "于都县工业园", shops: 150, brands: 100, isLocal: true },
+];
